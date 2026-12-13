@@ -1,5 +1,5 @@
-import {propertyWarnings} from './readjustment.js?v=46fc5f6e8747';
-import {assess,TSUBO,resolveAddress,ZONE_LABELS,areaInSqm,switchAreaUnit,displayAmounts,validateInput} from './calc.js?v=c20261213a';
+import {propertyWarnings} from './readjustment.js?v=r20261213a';
+import {assess,TSUBO,resolveAddress,ZONE_LABELS,areaInSqm,switchAreaUnit,displayAmounts,validateInput} from './calc.js?v=c20261213b';
 const $=s=>document.querySelector(s),form=$('#assessment-form'),output=$('#result-content'),notice=$('#data-notice');
 const initial=output.innerHTML,fmt=new Intl.NumberFormat('ja-JP',{maximumFractionDigits:1});
 const esc=v=>String(v??'').replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));

@@ -1,0 +1,63 @@
+<div id="being-chosei-towa" style="max-width:820px;margin:auto;color:#263238;font-size:16px;line-height:1.9;">
+<style>#being-chosei-towa *{box-sizing:border-box}#being-chosei-towa h2{font-size:24px;line-height:1.5;color:#263238;margin:36px 0 14px;padding:0 0 8px;border:0;border-bottom:2px solid #00acab;background:none;font-weight:700}#being-chosei-towa h3{font-size:18px;color:#007b7a;margin:20px 0 6px;padding:0;border:0;background:none;font-weight:700}#being-chosei-towa p{margin:0 0 14px}#being-chosei-towa table{width:100%;border-collapse:collapse;margin:0 0 10px;font-size:15px}#being-chosei-towa th,#being-chosei-towa td{border:1px solid #dce7e7;padding:8px 10px;text-align:center}#being-chosei-towa th{background:#f1f9f9;font-weight:700}#being-chosei-towa .bt-key{padding:22px;background:#f1f9f9;border-radius:12px;margin:0 0 18px}#being-chosei-towa .bt-key strong{font-size:30px;color:#007b7a}#being-chosei-towa .bt-src{font-size:12px;color:#56676a}#being-chosei-towa .bt-cta{padding:26px 20px;background:#263238;color:#fff;border-radius:12px;margin-top:30px}#being-chosei-towa .bt-cta a{display:block;text-align:center;border-radius:6px;padding:12px;margin-top:10px;font-weight:700;text-decoration:none}#being-chosei-towa .bt-tel{background:#00acab}#being-chosei-towa .bt-tel,#being-chosei-towa .bt-tel *{color:#fff !important}#being-chosei-towa .bt-tel strong{display:block;font-size:28px}#being-chosei-towa .bt-sub{background:#fff;color:#007b7a !important}#being-chosei-towa .bt-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 16px;margin:0 0 22px;border:2px solid #00acab;border-radius:10px;font-size:15px}#being-chosei-towa .bt-top span{font-weight:700;flex:1 1 220px}#being-chosei-towa .bt-top a{text-decoration:none;font-weight:700;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 14px;border:2px solid #00acab;border-radius:6px;line-height:1.3}#being-chosei-towa .bt-top-tel{background:#00acab;color:#fff !important;font-size:17px}#being-chosei-towa .bt-top-link{color:#007b7a !important;background:#fff;font-size:15px}#being-chosei-towa .bt-mid{padding:20px;margin:18px 0 6px;background:#f1f9f9;border-radius:12px}#being-chosei-towa .bt-mid p{margin:0 0 10px;font-weight:700}#being-chosei-towa .bt-mid div{display:grid;grid-template-columns:1fr 1fr;gap:10px}#being-chosei-towa .bt-mid a{display:block;text-align:center;border-radius:6px;padding:12px 8px;font-weight:700;text-decoration:none;line-height:1.4}#being-chosei-towa .bt-mid-tel{background:#00acab;color:#fff !important}#being-chosei-towa .bt-mid-form{background:#fff;border:2px solid #00acab;color:#007b7a !important}@media(max-width:600px){#being-chosei-towa .bt-mid div{grid-template-columns:1fr}}#being-chosei-towa .bt-ans{padding:18px 20px;margin:0 0 22px;border:2px solid #00acab;border-radius:12px;background:#fff}#being-chosei-towa .bt-ans p{margin:0 0 6px}#being-chosei-towa .bt-ans .lbl{font-weight:700;color:#007b7a;font-size:14px;margin:0 0 4px}#being-chosei-towa .bt-ans ul{margin:6px 0 0;padding-left:1.3em}</style>
+<div class="bt-ans"><p class="lbl">この記事の答え</p>
+<p><strong>市街化調整区域は、街が広がりすぎないように「家などを建てることをおさえている区域」</strong>です。ひたちなか市では、市の中心部や駅のまわり、海沿いの一部をのぞく広い範囲が調整区域です。家を建てるのに許可が必要になるため、市街化区域より価格は低めで、買える方が限られることもあります。ただ、<strong>調整区域だから売れない、とは限りません。</strong>家を建てられるかどうかなどで、売れる可能性は大きく変わります。</p></div>
+
+<p>「親から相続した土地が、調整区域だと言われた。そもそも調整区域って何？」「売れないと聞いたけれど、本当？」。ビーイングには、そんなお困りごとのご相談がよく寄せられます。この記事では、市街化調整区域とは何かを、ひたちなか市の地図を使ってやさしくまとめました。</p>
+
+<div class="bt-top"><span>ご相談の内容は、外にもれることはありません</span><a class="bt-top-tel" href="tel:0293544000">☎ 029-354-4000</a><a class="bt-top-link" href="https://www.beingfudousan.com/satei/">フォームで相談する ›</a></div>
+
+<h2>市街化調整区域とは</h2>
+<p>都市計画法では、街づくりのために、市の中を大きく2つに分けています。</p>
+<p>・<strong>市街化区域</strong>：これから街として整えていく区域。住宅やお店を建てやすい<br>・<strong>市街化調整区域</strong>：田畑や自然を守るため、街が広がるのをおさえる区域。家などを建てるには許可が必要</p>
+<p>この区分けのことを「線引き」といいます。ひたちなか市（当時の勝田市・那珂湊市）で線引きが行われたのは、<strong>昭和46年（1971年）</strong>です。それより前からある集落や家は、調整区域の中にもたくさんあり、今もふつうに暮らしている方がいます。</p>
+
+<h2>ひたちなか市の調整区域は、どこ？</h2>
+<figure style="margin:20px 0;"><img src="https://morokawa79-cpu.github.io/hitachinaka-map/being-assets/img/hitachinaka-senbiki.jpg" alt="ひたちなか市の市街化区域と市街化調整区域のおおよその地図" style="width:100%;height:auto;border-radius:10px;border:1px solid #dce7e7;"><figcaption style="font-size:12px;color:#78909c;margin-top:4px;">色のついた所が市街化区域（用途地域のある所）、色のない所が主に市街化調整区域です。おおよその図です。</figcaption></figure>
+<p>勝田駅・佐和駅のまわりや、那珂湊・阿字ケ浦の海沿いなどが市街化区域で、そのまわりに広がる田畑や集落の多くが調整区域です。津田、枝川、長砂、中根、高野などには、調整区域の土地や家がたくさんあります。</p>
+<p>正確な区域は、土地ごとに市の都市計画図や窓口で確かめる必要があります。<strong>境目に近い土地は、とくに注意</strong>が必要です。</p>
+
+<h2>市街化区域とのちがい</h2>
+<table>
+<tr><th></th><th>市街化区域</th><th>市街化調整区域</th></tr>
+<tr><td>家を建てる</td><td>決まりの範囲で建てられる</td><td>許可が必要。建てられないこともある</td></tr>
+<tr><td>土地の価格</td><td>高め</td><td>低め。家を建てられるかで大きく違う</td></tr>
+<tr><td>買える方</td><td>広い</td><td>限られることがある</td></tr>
+</table>
+<p class="bt-src">一般的なめやすです。土地ごとに条件は違います。</p>
+
+<div class="bt-mid"><p>「うちの土地は調整区域？」まずはご相談ください。</p><div><a class="bt-mid-tel" href="tel:0293544000">☎ 電話で相談<br>029-354-4000</a><a class="bt-mid-form" href="https://www.beingfudousan.com/satei/">フォームで<br>無料査定を依頼</a></div></div>
+
+<h2>「調整区域だから売れない」とは限りません</h2>
+<p>調整区域の土地や家も、売れる可能性はあります。価格や売れやすさを大きく分けるのは、次のようなことです。</p>
+<p>・家を建てられる土地かどうか（ご家族の状況によっても変わります）<br>・農地（田畑）かどうか<br>・道路、水道・排水などのインフラ<br>・ハザードマップ（浸水など）の状況<br>・建物の状態</p>
+<p>どれも土地ごとに答えが違い、確かめるには専門的な調査が必要です。くわしくは、<strong>事務所で、地図や資料を見ながら</strong>ご説明します。</p>
+
+<h2>お困りごと別の記事</h2>
+<p>・<a href="https://www.beingfudousan.com/blog/entry-873406/">調整区域の土地は売れる？価格の決まり方</a><br>・<a href="https://www.beingfudousan.com/blog/entry-900103/">調整区域の戸建ては売れる？</a><br>・<a href="https://www.beingfudousan.com/blog/entry-905345/">既存宅地（調整区域）は家を建てられる？</a><br>・<a href="https://www.beingfudousan.com/blog/entry-904855/">相続した調整区域の実家、傷ませない管理と売る時期</a><br>・<a href="https://www.beingfudousan.com/blog/entry-905347/">調整区域の実家、かんたん査定でどこまでわかる？</a><br>・<a href="https://www.beingfudousan.com/blog/entry-888362/">相続した農地はどうする？</a></p>
+<p><a href="https://www.beingfudousan.com/blog/entry-855000/"><strong>▶ 名前・電話・番地なしで使える、かんたん査定で目安を見る ›</strong></a></p>
+
+<h2>調整区域の売却は、専門的な判断の連続です</h2>
+<p>調整区域の土地・家は、売れる可能性はあっても、家を建てられるかどうか、道路や水道、農地の手続き、建物の状態など、確かめることがたくさんあります。ひとつ見落とすと、売れるはずのものが売れなかったり、あとで買主さんとの話がこじれたりします。</p>
+<p>ビーイングは、<strong>スタッフ全員が宅地建物取引士</strong>です。そのうえで、<strong>一級建築士</strong>と、現場監督の経験がある<strong>1級施工管理技士・2級管工事施工管理技士</strong>がそろっています。とくに調整区域でカギになる水道・排水などのインフラは、管工事の現場を経験したスタッフが、配管の状況まで確かめます。ひたちなか市で、調整区域の土地・家の売却を数多く手がけてきました。</p>
+<p>「うちの土地はどうだろう」と思ったら、まずは事務所でお話をお聞かせください。</p>
+<h2>よくある質問</h2>
+<h3>調整区域の家に、このまま住み続けられますか？</h3>
+<p>はい。今ある家に住み続けることはできます。</p>
+<h3>調整区域の家は、建て替えられますか？</h3>
+<p>条件によって変わります。建て替えられる場合もあれば、むずかしい場合もあります。壊す前に、まずはご相談ください。</p>
+<h3>自分の土地が調整区域かどうか、どこで分かりますか？</h3>
+<p>市の都市計画図や窓口で確かめられます。ビーイングでもお調べしますので、町名と地番が分かるもの（固定資産税の納税通知書など）をお持ちください。</p>
+
+<h2>関連する記事</h2>
+<p><a href="https://www.beingfudousan.com/blog/entry-874036/">ひたちなか市の町別 土地相場マップ ›</a><br><a href="https://www.beingfudousan.com/blog/entry-889677/">津田の土地相場（調整区域） ›</a><br><a href="https://www.beingfudousan.com/blog/entry-873405/">相続した家・土地、どうする？ ›</a></p>
+<div class="bt-cta">
+<p style="margin:0 0 4px;font-size:20px;font-weight:700;">調整区域の土地・家のご相談は、地元のビーイングへ</p>
+<p style="margin:0;font-size:14px;color:#eceff1;">まずは事務所で、お話をお聞かせください。ご相談・査定は無料で、内容が外にもれることはありません。</p>
+<a class="bt-tel" href="tel:0293544000"><span style="font-size:14px;">お電話で相談する（無料）</span><strong>029-354-4000</strong><span style="font-size:12px;">9:00〜18:00（水曜・GW・お盆・年末年始を除く）</span><span style="display:block;font-size:13px;margin-top:4px;">「ホームページを見た」とお伝えいただくと、お話がスムーズです</span></a>
+<a class="bt-sub" href="https://www.beingfudousan.com/satei/">フォームで無料査定を依頼する ›</a>
+<a class="bt-sub" href="https://www.beingfudousan.com/blog/entry-855000/">名前も電話番号も不要のかんたん査定で目安を見る ›</a>
+</div>
+<div class="bt-author" style="margin:22px 0 0;padding:14px 16px;border:1px solid #dce7e7;border-radius:10px;font-size:14px;line-height:1.7;background:#fff;"><strong>この記事の執筆・監修</strong><br>杉山 正（宅地建物取引士・一級建築士／有限会社ビーイング 代表）<br><a href="https://www.beingfudousan.com/blog/entry-884455/">ビーイングについて ›</a></div>
+<p class="bt-src" style="margin-top:18px;">地図：国土地理院、用途地域：国土交通省 国土数値情報（2019年）をもとにビーイングが作成。区域はおおよそです。内容は2026年12月時点のものです。建てられるかどうかは、土地ごとに市の基準で判断されます。</p>
+</div>

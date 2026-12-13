@@ -1,4 +1,4 @@
-import {propertyWarnings} from './readjustment.js?v=r20261213a';
+import {propertyWarnings} from './readjustment.js?v=r20261213b';
 import {assess,TSUBO,resolveAddress,ZONE_LABELS,areaInSqm,switchAreaUnit,displayAmounts,validateInput} from './calc.js?v=c20261213b';
 const $=s=>document.querySelector(s),form=$('#assessment-form'),output=$('#result-content'),notice=$('#data-notice');
 const initial=output.innerHTML,fmt=new Intl.NumberFormat('ja-JP',{maximumFractionDigits:1});

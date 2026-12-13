@@ -1,4 +1,4 @@
-// Googleアナリティクス（ビーイングHPと同じプロパティ）。入力した町名・面積・査定額は送らない。
+// Googleアナリティクス（ビーイングHPと同じプロパティ、社内だけが見る）。2026-12-13 社長指示で、町名・区域・面積・築年数・構造・査定額（万円）も記録する。番地・名前・電話は入力自体がない。
 (()=>{
   const ID='G-PHWT2NZXSV';
   const embedded=new URLSearchParams(location.search).get('embed')==='1';

@@ -112,14 +112,14 @@ function render(result){
 async function calculate(input){
   if(!market)throw Error('データを読み込めませんでした。ページを再読み込みしてください。');
   const result=assess(input,market,towns,structures);cancelCalculation();showingResult=true;updateResultVisibility();updateWizardProgress();
-  if(result.status==='consultation'){render(result);track('kantan_result',{property_kind:'house_business',result_status:'consultation'});focusResult();return result;}
+  if(result.status==='consultation'){render(result);track('kantan_result',{property_kind:'house_business',result_status:'consultation',town:result.input?.town});focusResult();return result;}
   output.innerHTML='<div class="loading-result" role="status"><span class="loading-spinner" aria-hidden="true"></span><h3>査定結果を準備しています</h3><p>もう少しで価格の目安を表示します。</p></div>';
   $('#result').setAttribute('aria-busy','true');$('.submit').disabled=true;$('.submit').textContent='査定結果を準備しています…';
   focusResult();
   const completed=await new Promise(resolve=>{pendingResolve=resolve;pendingTimer=setTimeout(()=>{pendingTimer=null;pendingResolve=null;resolve(true);},4000);});
   if(!completed)return null;
   $('#result').removeAttribute('aria-busy');$('.submit').disabled=false;$('.submit').innerHTML=submitLabel;render(result);
-  track('kantan_result',{property_kind:input.kind,result_status:result.status});
+  {const ri=result.input,am=displayAmounts(result);track('kantan_result',{property_kind:ri.kind,result_status:result.status,town:ri.town,zone:ri.zone,land_sqm:Math.round(ri.landArea),building_sqm:ri.buildingArea?Math.round(ri.buildingArea):undefined,building_age:ri.age??undefined,structure:ri.kind==='house'?ri.structure:undefined,price_low_man:Math.round(am.low/10000),price_high_man:Math.round(am.high/10000),price_center_man:Math.round(am.total/10000),comparable_count:result.cases?.length??0,confidence:result.confidence});}
   focusResult();return result;
 }
 function focusResult(target=$('#result')){

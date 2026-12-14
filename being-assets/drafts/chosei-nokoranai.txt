@@ -1,0 +1,60 @@
+<div id="being-chosei-nokoranai" style="max-width:820px;margin:auto;color:#263238;font-size:16px;line-height:1.9;">
+<style>#being-chosei-nokoranai *{box-sizing:border-box}#being-chosei-nokoranai h2{font-size:24px;line-height:1.5;color:#263238;margin:36px 0 14px;padding:0 0 8px;border:0;border-bottom:2px solid #00acab;background:none;font-weight:700}#being-chosei-nokoranai h3{font-size:18px;color:#007b7a;margin:20px 0 6px;padding:0;border:0;background:none;font-weight:700}#being-chosei-nokoranai p{margin:0 0 14px}#being-chosei-nokoranai table{width:100%;border-collapse:collapse;margin:0 0 10px;font-size:15px}#being-chosei-nokoranai th,#being-chosei-nokoranai td{border:1px solid #dce7e7;padding:8px 10px;text-align:center}#being-chosei-nokoranai th{background:#f1f9f9;font-weight:700}#being-chosei-nokoranai .bt-key{padding:22px;background:#f1f9f9;border-radius:12px;margin:0 0 18px}#being-chosei-nokoranai .bt-key strong{font-size:30px;color:#007b7a}#being-chosei-nokoranai .bt-src{font-size:12px;color:#56676a}#being-chosei-nokoranai .bt-cta{padding:26px 20px;background:#263238;color:#fff;border-radius:12px;margin-top:30px}#being-chosei-nokoranai .bt-cta a{display:block;text-align:center;border-radius:6px;padding:12px;margin-top:10px;font-weight:700;text-decoration:none}#being-chosei-nokoranai .bt-tel{background:#00acab}#being-chosei-nokoranai .bt-tel,#being-chosei-nokoranai .bt-tel *{color:#fff !important}#being-chosei-nokoranai .bt-tel strong{display:block;font-size:28px}#being-chosei-nokoranai .bt-sub{background:#fff;color:#007b7a !important}#being-chosei-nokoranai .bt-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 16px;margin:0 0 22px;border:2px solid #00acab;border-radius:10px;font-size:15px}#being-chosei-nokoranai .bt-top span{font-weight:700;flex:1 1 220px}#being-chosei-nokoranai .bt-top a{text-decoration:none;font-weight:700;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 14px;border:2px solid #00acab;border-radius:6px;line-height:1.3}#being-chosei-nokoranai .bt-top-tel{background:#00acab;color:#fff !important;font-size:17px}#being-chosei-nokoranai .bt-top-link{color:#007b7a !important;background:#fff;font-size:15px}#being-chosei-nokoranai .bt-mid{padding:20px;margin:18px 0 6px;background:#f1f9f9;border-radius:12px}#being-chosei-nokoranai .bt-mid p{margin:0 0 10px;font-weight:700}#being-chosei-nokoranai .bt-mid div{display:grid;grid-template-columns:1fr 1fr;gap:10px}#being-chosei-nokoranai .bt-mid a{display:block;text-align:center;border-radius:6px;padding:12px 8px;font-weight:700;text-decoration:none;line-height:1.4}#being-chosei-nokoranai .bt-mid-tel{background:#00acab;color:#fff !important}#being-chosei-nokoranai .bt-mid-form{background:#fff;border:2px solid #00acab;color:#007b7a !important}@media(max-width:600px){#being-chosei-nokoranai .bt-mid div{grid-template-columns:1fr}}#being-chosei-nokoranai .bt-ans{padding:18px 20px;margin:0 0 22px;border:2px solid #00acab;border-radius:12px;background:#fff}#being-chosei-nokoranai .bt-ans p{margin:0 0 6px}#being-chosei-nokoranai .bt-ans .lbl{font-weight:700;color:#007b7a;font-size:14px;margin:0 0 4px}#being-chosei-nokoranai .bt-ans ul{margin:6px 0 0;padding-left:1.3em}</style>
+<div class="bt-ans"><p class="lbl">この記事の答え</p>
+<p>市街化調整区域の土地や家も、買い手が見つかる可能性はあります。ただ、<strong>台風19号で水につかった場所</strong>、<strong>木がたくさんお隣にはみ出している</strong>、<strong>建物の傷みがひどい</strong>、といったことが重なると、売れた値段より、木を切る・片づけるなどの費用のほうが大きくなり、<strong>売っても手元にお金が残らないこともあります。</strong>こうした物件ほど、早めに費用を見積もって、手元にいくら残るかを比べることが大切です。</p></div>
+
+<p>「調整区域の土地や実家を相続したけれど、木は伸び放題、家も傷んできた。どうしたらいいか分からない」。ビーイングには、そんなお困りごとのご相談が寄せられています。そのなかで、正直にお伝えしなければならないこともあります。それが、<strong>「売っても、手元にお金が残らないことがある」</strong>ということです。</p>
+<p>この記事では、どんな物件がそうなりやすいのかをまとめました。</p>
+
+<p style="margin:14px 0;padding:10px 14px;background:#f7f5f0;border-radius:8px;font-size:15px;">そもそも「市街化調整区域」とは？ という方は → <a href="https://www.beingfudousan.com/blog/entry-905393/"><strong>市街化調整区域とは？ひたちなか市の調整区域を地図で</strong></a></p>
+<div class="bt-top"><span>ご相談の内容は、外にもれることはありません</span><a class="bt-top-tel" href="tel:0293544000">☎ 029-354-4000</a><a class="bt-top-link" href="https://www.beingfudousan.com/satei/">フォームで相談する ›</a></div>
+
+<h2>手元にお金が残らないのは、どういうとき？</h2>
+<p>売ったときに手元に残るお金は、ざっくり言うと次のとおりです。</p>
+<p style="padding:14px 18px;background:#f1f9f9;border-radius:10px;font-weight:700;">手元に残るお金 ＝ 売れた値段 － 売るためにかかる費用</p>
+<p>売るためにかかる費用には、仲介手数料のほか、<strong>境界の確認や測量、木を切る費用、家の中の片づけ、場合によっては建物の解体</strong>などがあります。調整区域の物件は、もともと値段が市街化区域より低めのことが多いため、費用が大きいと、差し引きで手元にほとんど残らない、ということが起こります。</p>
+<p><strong>道路に接していない土地や、水道が引かれていない土地</strong>は、厳しくなる可能性があります。気になる場合は、ご相談ください。</p>
+
+<h2>1. 台風19号で水につかった場所</h2>
+<p>2019年10月の台風19号（令和元年東日本台風）では、ひたちなか市でも那珂川沿いなどで家や田畑が水につかりました。こうした場所は、<strong>買いたい方が少なくなり、値段が下がりやすい</strong>のが正直なところです。</p>
+<p>2020年8月からは、家や土地を売買するときに、<strong>水害のハザードマップで、その場所がどうなっているかを買う方に説明すること</strong>が不動産会社に義務づけられました。水につかったことがある場合も、知っていることは買う方にお伝えする必要があります。隠して売ると、あとで大きなトラブルになりかねません。</p>
+<p>水につかったことがある土地も、まずはご相談ください。</p>
+
+<h2>2. 木がたくさん、お隣にはみ出している</h2>
+<p>調整区域の土地は広く、庭木や竹が何十年も伸びたままになっていることがよくあります。枝や根がお隣の土地や道路にはみ出していると、<strong>売る前に切ってほしい</strong>と買う方から求められることが多く、高い木や竹やぶになると、切る費用も大きくなります。</p>
+<p>また、2023年4月の民法の改正で、はみ出した枝について、持ち主に切るよう伝えても切らないときなどは、<strong>お隣の方が自分で切れる</strong>場合が決められました。そのときの費用を、持ち主が求められることもあります。木は毎年伸びるので、<strong>放っておくほど費用が増えます。</strong></p>
+
+<h2>3. 建物の傷みがひどい</h2>
+<p>人が住まなくなって長い家は、雨もりやカビ、シロアリなどで傷みが進みます。調整区域では、<strong>建物を壊すと新しく家を建てられなくなるおそれ</strong>があるため、壊すかどうかは物件ごとに慎重に考える必要があります（くわしくは<a href="https://www.beingfudousan.com/blog/entry-898058/">古い家は壊して売る？そのまま売る？</a>）。</p>
+<p>ただ、傷みがひどく、そのままでは住めない家は、買う方が直す費用や壊す費用を見込むため、値段が大きく下がります。家の中に荷物がたくさん残っていれば、その片づけの費用もかかります。</p>
+
+<div class="bt-mid"><p>「うちは手元にいくら残る？」まずはご相談ください。</p><div><a class="bt-mid-tel" href="tel:0293544000">☎ 電話で相談<br>029-354-4000</a><a class="bt-mid-form" href="https://www.beingfudousan.com/satei/">フォームで<br>無料査定を依頼</a></div></div>
+
+<h2>手元にお金を残すために</h2>
+<figure style="margin:20px 0;"><img src="https://morokawa79-cpu.github.io/hitachinaka-map/being-assets/img/chosei-bassai.jpg" alt="木を切る・片づけるなどの費用も、先に知っておきたいところです" style="width:100%;height:auto;border-radius:10px;"><figcaption style="font-size:12px;color:#78909c;margin-top:4px;">木を切る・片づけるなどの費用も、先に知っておきたいところです（写真はイメージです）</figcaption></figure>
+<p>売れそうな値段だけでなく、<strong>木を切る、片づける、測量するなどの費用</strong>も先に知っておくことが大切です。早めに動くほど、選べる道は多くなります。どんな順番で、何から手をつければよいかは土地ごとに違うので、<strong>事務所で、地図や資料を見ながら</strong>ご説明します。</p>
+<h2>調整区域の売却は、専門的な判断の連続です</h2>
+<p>調整区域の土地・家は、売れる可能性はあっても、家を建てられるかどうか、道路や水道、農地の手続き、建物の状態など、確かめることがたくさんあります。ひとつ見落とすと、売れるはずのものが売れなかったり、あとで買主さんとの話がこじれたりします。</p>
+<p>ビーイングは、<strong>スタッフ全員が宅地建物取引士</strong>です。そのうえで、<strong>一級建築士</strong>と、現場監督の経験がある<strong>1級施工管理技士・2級管工事施工管理技士</strong>がそろっています。とくに調整区域でカギになる水道・排水などのインフラは、管工事の現場を経験したスタッフが、配管の状況まで確かめます。ひたちなか市で、調整区域の土地・家の売却を数多く手がけてきました。</p>
+<p>「うちの土地はどうだろう」と思ったら、まずは事務所でお話をお聞かせください。</p>
+<h2>よくある質問</h2>
+<h3>手元に残らないなら、持ち続けたほうがいいですか？</h3>
+<p>持ち続けても、固定資産税や草刈り・木の手入れの費用はかかり続けます。はみ出した木や傷んだ建物で、ご近所に迷惑をかけてしまうおそれもあります。売る場合と持ち続ける場合の両方を比べて決めましょう。</p>
+<h3>水につかったことは、言わなくてもいいですか？</h3>
+<p>知っていることは、買う方にお伝えする必要があります。あとで分かると、契約のトラブルになりかねません。どう伝えるかも含めて、ご相談ください。</p>
+<h3>木を切るのは、売る前と売った後のどちらがいいですか？</h3>
+<p>物件や買う方との話し合いによって変わります。先に切ったほうが売りやすい場合も、買う方が自分で切る前提で値段を決める場合もあります。見積もりをとって比べましょう。</p>
+
+<h2>関連する記事</h2>
+<p><a href="https://www.beingfudousan.com/blog/entry-905393/">市街化調整区域とは？（地図つき） ›</a><br><a href="https://www.beingfudousan.com/blog/entry-873406/">市街化調整区域の土地は売れる？ ›</a><br><a href="https://www.beingfudousan.com/blog/entry-900103/">市街化調整区域の戸建ては売れる？ ›</a><br><a href="https://www.beingfudousan.com/blog/entry-880024/">空き家を放置するとどうなる？ ›</a><br><a href="https://www.beingfudousan.com/blog/entry-887867/">お隣に土地・家を売るには ›</a></p>
+
+<div class="bt-cta">
+<p style="margin:0 0 4px;font-size:20px;font-weight:700;">手元にいくら残るか、先に調べます</p>
+<p style="margin:0;font-size:14px;color:#eceff1;">売れる値段だけでなく、売るためにかかる費用も含めてお伝えします。ご相談・査定は無料で、内容が外にもれることはありません。</p>
+<a class="bt-tel" href="tel:0293544000"><span style="font-size:14px;">お電話で相談する（無料）</span><strong>029-354-4000</strong><span style="font-size:12px;">9:00〜18:00（水曜・GW・お盆・年末年始を除く）</span><span style="display:block;font-size:13px;margin-top:4px;">「ホームページを見た」とお伝えいただくと、お話がスムーズです</span></a>
+<a class="bt-sub" href="https://www.beingfudousan.com/satei/">フォームで無料査定を依頼する ›</a>
+<a class="bt-sub" href="https://www.beingfudousan.com/blog/entry-855000/">名前も電話番号も不要のかんたん査定で目安を見る ›</a>
+</div>
+<div class="bt-author" style="margin:22px 0 0;padding:14px 16px;border:1px solid #dce7e7;border-radius:10px;font-size:14px;line-height:1.7;background:#fff;"><strong>この記事の執筆・監修</strong><br>杉山 正（宅地建物取引士・一級建築士／有限会社ビーイング 代表）<br><a href="https://www.beingfudousan.com/blog/entry-884455/">ビーイングについて ›</a></div>
+<p class="bt-src" style="margin-top:18px;">表紙の写真はイメージです。内容は2026年12月時点のものです。手元に残るお金は、物件の状態や売り方によって大きく変わります。</p>
+</div>
